@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fontawesome.com/icons/download?f=classic&s=thin.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home">Tanvi Verma <br> Portfolio</a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#resume" class="nav-link">Resume</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- tanvi Section -->
+    <section id="home" class="tanvi">
+        <div class="tanvi-container">
+            <div class="tanvi-content">
+                <h1 class="tanvi-title">Hi, I'm <span class="highlight">Tanvi Verma</span></h1>
+                <h2 class="tanvi-subtitle">Frontend Developer</h2>
+                <p class="tanvi-description">
+                   <i>I create beautiful, responsive websites with modern technologies 
+                    and focus on user experience and clean code. I'am focusing on 
+                    gaining more knowledge and skills to improve myself.</i> 
+                </p>
+                <div class="tanvi-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#resume" class="btn btn-primary">View my Resume</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="tanvi-image">
+                <img src="img/TANVI_cet_cap-removebg-preview.png" 
+                     alt="Professional portrait of a developer">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="about.jpg" 
+                         alt="Developer working on laptop with code visible on screen">
+                </div>
+                <div class="about-text">
+                    <h3>Creating digital experiences that matter</h3>
+                    <p>
+                       <i> I'm a passionate frontend developer, creating modern web 
+                        applications. I specialize in responsive design, performance 
+                        optimization, and creating intuitive user interfaces.</i>
+                    </p>
+                    <p>
+                        <i>My approach combines technical expertise with design sensibility to 
+                        deliver solutions that not only function perfectly but also provide 
+                        exceptional user experiences.</i>
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">3 <br>Projects</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">Looking forward </span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">Excited to explore</span>
+                            <span class="stat-label">Knowledge & Skills</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Frontend Development</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">HTML/CSS</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                        <span class="skill-percentage">95%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">JavaScript</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">React</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                        <span class="skill-percentage">85%</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Design Tools</h3>
+                    <div class="skill-item">
+                        <span class="skill-name">Figma</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 88%"></div>
+                        </div>
+                        <span class="skill-percentage">88%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Adobe XD</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                        <span class="skill-percentage">80%</span>
+                    </div>
+                    <div class="skill-item">
+                        <span class="skill-name">Photoshop</span>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                        <span class="skill-percentage">90%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="img/Calculator.png" 
+                             alt="calculator">
+                    </div>
+                    <div class="project-content">
+                        <h3>Calculator</h3>
+                        <p>Responsive user friendly calculator</p>
+                        <div class="project-tech">
+                            <span>Html</span>
+                            <span>Css</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="http://127.0.0.1:5501/calcutator/index.html" class="project-link">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="img/Personal Portfolio.png" 
+                             alt="Portfolio">
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio</h3>
+                        <p>My Protfolio</p>
+                        <div class="project-tech">
+                            <span>JavaScript</span>
+                            <span>Html</span>
+                            <span>CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="http://127.0.0.1:5501/portfoilo2/index.html" class="project-link">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="landing.png" 
+                             alt="landing page">
+                    </div>
+                    <div class="project-content">
+                        <h3>Landing Page</h3>
+                        <p>Landing Page.</p>
+                        <div class="project-tech">
+                            <span>Html</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="http://127.0.0.1:5501/landing%20page%20music/index.html" class="project-link">Live Demo</a>   
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--Resume Section-->
+        <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">My Resume</h2>
+            <div class="resume-content">
+                <div class="resume-image">
+                        <img id="myresume" src="resume.jpg" alt="my resume in jpg form" width="30%" height="35%">
+                    </div>
+                <div class="resume-text">
+                    <h3>Let's Work Together</h3>
+                    <p> <i>Proactive and fast-learning Web-Developer. BBA Computer Application student with demonstrated skills in foundatiional coding, project coordination, and analatical thinking from academic projects and internships. Highly proficient in Microsoft Office Suite and Google Analytics. Seeking to contribute my analytical, coding and communication abilities to a dynamic team.</i>
+                        <br>
+                       <b> I'm excited to work with your company.</b>
+                    </p>
+                    <p>
+                        <i>Know more about me.</i>
+                        <br> 
+                        <br>
+                        <a href="resume.jpg" class="download-btn" Download>Download
+                           <i class="fa-thin fa-download"></i>
+                         </a>
+                    </p>  
+                </div>
+                    
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Share Your Thoughts</h3>
+                    <p>I'm always interested in new opportunities and exciting projects.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email:</strong> tanviverma1237@gmail.com
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone:</strong> +91 9975509371
+                        </div>
+                        <div class="contact-item">
+                            <strong>Location:</strong> India, Maharashtra
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/tanvi-verma1237/" class="social-link">LinkedIn</a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Portfolio. All rights reserved.</p>
+            <p>Thank you for visiting my Portfolio.</p>
+        </div>
+    </footer>
+</body>
+</html>
